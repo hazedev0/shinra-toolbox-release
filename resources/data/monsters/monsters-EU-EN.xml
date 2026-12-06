@@ -9,7 +9,11 @@
 		<Monster name="Human Male Archer" id="10106" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Male Priest" id="10107" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Male Mystic" id="10108" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Male Reaper" id="10109" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Male Gunner" id="10110" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Male Brawler" id="10111" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Male Ninja" id="10112" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Male Valkyrie" id="10113" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Female Warrior" id="10201" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Female Lancer" id="10202" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Female Slayer" id="10203" isBoss="False" hp="0" speciesId="0" />
@@ -18,7 +22,11 @@
 		<Monster name="Human Female Archer" id="10206" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Female Priest" id="10207" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Female Mystic" id="10208" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Female Reaper" id="10209" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Female Gunner" id="10210" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Human Female Brawler" id="10211" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Female Ninja" id="10212" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Human Female Valkyrie" id="10213" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Male Warrior" id="10301" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Male Lancer" id="10302" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Male Slayer" id="10303" isBoss="False" hp="0" speciesId="0" />
@@ -27,6 +35,11 @@
 		<Monster name="High Elf Male Archer" id="10306" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Male Priest" id="10307" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Male Mystic" id="10308" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Male Reaper" id="10309" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Male Gunner" id="10310" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Male Brawler" id="10311" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Male Ninja" id="10312" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Male Valkyrie" id="10313" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Female Warrior" id="10401" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Female Lancer" id="10402" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Female Slayer" id="10403" isBoss="False" hp="0" speciesId="0" />
@@ -35,7 +48,11 @@
 		<Monster name="High Elf Female Archer" id="10406" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Female Priest" id="10407" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Female Mystic" id="10408" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Female Reaper" id="10409" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="High Elf Female Gunner" id="10410" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Female Brawler" id="10411" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Female Ninja" id="10412" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="High Elf Female Valkyrie" id="10413" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Male Warrior" id="10501" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Male Lancer" id="10502" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Male Slayer" id="10503" isBoss="False" hp="0" speciesId="0" />
@@ -44,6 +61,11 @@
 		<Monster name="Aman Male Archer" id="10506" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Male Priest" id="10507" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Male Mystic" id="10508" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Male Reaper" id="10509" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Male Gunner" id="10510" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Male Brawler" id="10511" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Male Ninja" id="10512" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Male Valkyrie" id="10513" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Female Warrior" id="10601" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Female Lancer" id="10602" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Female Slayer" id="10603" isBoss="False" hp="0" speciesId="0" />
@@ -52,6 +74,11 @@
 		<Monster name="Aman Female Archer" id="10606" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Female Priest" id="10607" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Aman Female Mystic" id="10608" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Female Reaper" id="10609" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Female Gunner" id="10610" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Female Brawler" id="10611" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Female Ninja" id="10612" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Aman Female Valkyrie" id="10613" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Male Warrior" id="10701" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Male Lancer" id="10702" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Male Slayer" id="10703" isBoss="False" hp="0" speciesId="0" />
@@ -60,6 +87,11 @@
 		<Monster name="Castanic Male Archer" id="10706" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Male Priest" id="10707" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Male Mystic" id="10708" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Male Reaper" id="10709" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Male Gunner" id="10710" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Male Brawler" id="10711" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Male Ninja" id="10712" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Male Valkyrie" id="10713" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Warrior" id="10801" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Lancer" id="10802" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Slayer" id="10803" isBoss="False" hp="0" speciesId="0" />
@@ -68,7 +100,10 @@
 		<Monster name="Castanic Female Archer" id="10806" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Priest" id="10807" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Mystic" id="10808" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Female Reaper" id="10809" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Gunner" id="10810" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Female Brawler" id="10811" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Castanic Female Ninja" id="10812" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Castanic Female Valkyrie" id="10813" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Popori Warrior" id="10901" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Popori Lancer" id="10902" isBoss="False" hp="0" speciesId="0" />
@@ -78,7 +113,11 @@
 		<Monster name="Popori Archer" id="10906" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Popori Priest" id="10907" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Popori Mystic" id="10908" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Popori Reaper" id="10909" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Popori Gunner" id="10910" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Popori Brawler" id="10911" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Popori Ninja" id="10912" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Popori Valkyrie" id="10913" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Elin Warrior" id="11001" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Elin Lancer" id="11002" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Elin Slayer" id="11003" isBoss="False" hp="0" speciesId="0" />
@@ -100,6 +139,11 @@
 		<Monster name="Baraka Archer" id="11106" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Baraka Priest" id="11107" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Baraka Mystic" id="11108" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Baraka Reaper" id="11109" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Baraka Gunner" id="11110" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Baraka Brawler" id="11111" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Baraka Ninja" id="11112" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Baraka Valkyrie" id="11113" isBoss="False" hp="0" speciesId="0" />
 	</Zone>
 	<Zone id="1" name="Ruinweald" >
 		<Monster name="Skittish Unicorn" id="1" isBoss="False" hp="0" speciesId="0" />
@@ -5977,6 +6021,7 @@
 		<Monster name="Grotto of Lost Souls Entrance" id="9782" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Dark Reach Citadel Entrance" id="9783" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Thaumetal Refinery Entrance" id="9794" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Broken Dimension Entrance" id="9901" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Antaroth's Abyss Entrance" id="9920" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Western Baldera Camp" id="10001" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Central Baldera Camp" id="10002" isBoss="False" hp="0" speciesId="0" />
@@ -7057,6 +7102,12 @@
 		<Monster name="Whurloc" id="7007" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Ellonia" id="8000" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="9000" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Achates" id="9601" isBoss="False" hp="100000000" speciesId="4" />
+		<Monster name="Achates" id="9602" isBoss="False" hp="300000" speciesId="4" />
+		<Monster name="Frostwulf" id="9611" isBoss="False" hp="100000000" speciesId="4" />
+		<Monster name="Frostwulf" id="9612" isBoss="False" hp="300000" speciesId="4" />
+		<Monster name="Teleportal" id="9700" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="9710" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Gulias" id="9805" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Training Golem" id="9996" isBoss="False" hp="100" speciesId="0" />
 		<Monster name="Training Dummy" id="9997" isBoss="False" hp="100" speciesId="0" />
@@ -13132,6 +13183,15 @@
 		<Monster name="Gulon Hunter" id="3003" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Imp Subject" id="9002" isBoss="False" hp="0" speciesId="0" />
 	</Zone>
+	<Zone id="500" name="Fernbrook Cottage" >
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
+	<Zone id="501" name="Willowmere Homestead" >
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
+	<Zone id="502" name="Highmeadow Manor" >
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
 	<Zone id="503" name="Federation Commander Residence" >
 		<Monster name="Dougal" id="1001" isBoss="False" hp="945" speciesId="0" />
 		<Monster name="Seir" id="1002" isBoss="False" hp="10000" speciesId="0" />
@@ -13149,6 +13209,28 @@
 		<Monster name="Arachnen" id="2005" isBoss="False" hp="181481" speciesId="0" />
 		<Monster name="Grapine" id="2006" isBoss="False" hp="272221" speciesId="0" />
 		<Monster name="Teleportal" id="3001" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
+	<Zone id="504" name="Rimecrest Aerie" >
+		<Monster name="Rimecrest Frostweaver" id="500" isBoss="False" hp="12000000" speciesId="0" />
+		<Monster name="Rimecrest Frostcaller" id="510" isBoss="False" hp="12000000" speciesId="0" />
+		<Monster name="Rimecrest Crusher" id="600" isBoss="False" hp="12000000" speciesId="0" />
+		<Monster name="Rimecrest Rager" id="610" isBoss="False" hp="12000000" speciesId="0" />
+		<Monster name="Rimecrest Huntsman" id="700" isBoss="False" hp="12000000" speciesId="0" />
+		<Monster name="Warden of the Gate" id="710" isBoss="False" hp="40000000" speciesId="0" />
+		<Monster name="Defeat Frostwulf on the Frozen Mere" id="911" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Defeat Achates on the Gilded Aerie" id="912" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Frostwulf" id="1000" isBoss="True" hp="3000000000" speciesId="4" />
+		<Monster name="Rimefang Stalker" id="1401" isBoss="False" hp="12000000" speciesId="8" />
+		<Monster name="Frostclaw Scavenger" id="1402" isBoss="False" hp="6000000" speciesId="8" />
+		<Monster name="Rimefang Prowler" id="1404" isBoss="False" hp="6000000" speciesId="8" />
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Rime Patch" id="1600" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Achates" id="2000" isBoss="True" hp="4500000000" speciesId="4" />
+		<Monster name="Sunflare" id="2600" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Gilded Cage" id="2630" isBoss="False" hp="40000000" speciesId="0" />
+		<Monster name="Sunstone Warden" id="2640" isBoss="False" hp="30000000" speciesId="0" />
+		<Monster name="Rime Seal" id="4200" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Warden's Hoard" id="7000" isBoss="False" hp="500000" speciesId="0" />
 	</Zone>
 	<Zone id="505" name="Ruined Velika Banquet" >
 		<Monster name="Guard" id="1001" isBoss="False" hp="10000" speciesId="0" />
@@ -13430,6 +13512,15 @@
 		<Monster name="Globulin" id="81109" isBoss="False" hp="4128000" speciesId="0" />
 		<Monster name="Coagulus" id="81118" isBoss="False" hp="23121991" speciesId="0" />
 		<Monster name="Maggotling" id="81125" isBoss="False" hp="4128000" speciesId="0" />
+	</Zone>
+	<Zone id="512" name="Fernbrook Cottage (Unfurnished)" >
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
+	<Zone id="513" name="Willowmere Homestead (Unfurnished)" >
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
+	<Zone id="514" name="Highmeadow Manor (Unfurnished)" >
+		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
 	</Zone>
 	<Zone id="518" name="Allemantheia" >
 		<Monster name="Fraya" id="1001" isBoss="False" hp="10000" speciesId="0" />
@@ -14259,13 +14350,13 @@
 		<Monster name="Defeat Kalavese." id="911" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Thormentum." id="912" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Argog." id="913" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Kalavese" id="1000" isBoss="True" hp="2448000000" speciesId="8" />
+		<Monster name="Kalavese" id="1000" isBoss="True" hp="1696000000" speciesId="8" />
 		<Monster name="Teleportal" id="1501" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Teleportal" id="1502" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Teleportal" id="1504" isBoss="False" hp="60000" speciesId="0" />
-		<Monster name="Thormentum" id="2000" isBoss="True" hp="2608000000" speciesId="7" />
-		<Monster name="Argog" id="3001" isBoss="True" hp="3100000000" speciesId="8" />
+		<Monster name="Thormentum" id="2000" isBoss="True" hp="1696000000" speciesId="7" />
+		<Monster name="Argog" id="3001" isBoss="True" hp="2956800000" speciesId="8" />
 		<Monster name="Karakhir" id="4001" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Aktam" id="4002" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Hennika" id="4003" isBoss="False" hp="60000" speciesId="0" />
@@ -14951,14 +15042,14 @@
 		<Monster name="Archdevan Sorcerer" id="970" isBoss="False" hp="238651400" speciesId="0" />
 		<Monster name="Archdevan Archer" id="971" isBoss="False" hp="238651400" speciesId="0" />
 		<Monster name="Archdevan Warrior" id="972" isBoss="False" hp="238651400" speciesId="0" />
-		<Monster name="Revived Darkan" id="1000" isBoss="True" hp="4000000000" speciesId="10" />
+		<Monster name="Revived Darkan" id="1000" isBoss="True" hp="1696000000" speciesId="10" />
 		<Monster name="Exit Teleportal" id="1501" isBoss="False" hp="150000" speciesId="0" />
 		<Monster name="Teleportal" id="1502" isBoss="False" hp="150000" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="150000" speciesId="0" />
 		<Monster name="Teleportal" id="1504" isBoss="False" hp="150000" speciesId="0" />
 		<Monster name="Teleportal" id="1505" isBoss="False" hp="150000" speciesId="0" />
-		<Monster name="Revived Dakuryon" id="2000" isBoss="True" hp="3333333333" speciesId="0" />
-		<Monster name="Lakan" id="3000" isBoss="True" hp="7666666666" speciesId="4" />
+		<Monster name="Revived Dakuryon" id="2000" isBoss="True" hp="1696000000" speciesId="0" />
+		<Monster name="Lakan" id="3000" isBoss="True" hp="2956800000" speciesId="4" />
 		<Monster name="Mutated Perimos" id="4000" isBoss="True" hp="333333333" speciesId="0" />
 		<Monster name="Seir" id="5000" isBoss="False" hp="150000" speciesId="0" />
 		<Monster name="Oriyn's Arcana" id="5001" isBoss="False" hp="195458" speciesId="0" />
@@ -14984,12 +15075,12 @@
 		<Monster name="Defeat Nedra" id="911" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Ptakum" id="912" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Kylos" id="913" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Nedra" id="1000" isBoss="True" hp="5076000000" speciesId="10" />
+		<Monster name="Nedra" id="1000" isBoss="True" hp="1696000000" speciesId="10" />
 		<Monster name="Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="1502" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="10000" speciesId="0" />
-		<Monster name="Ptakum" id="2000" isBoss="True" hp="5940000000" speciesId="10" />
-		<Monster name="Kylos" id="3000" isBoss="True" hp="10659600000" speciesId="3" />
+		<Monster name="Ptakum" id="2000" isBoss="True" hp="1696000000" speciesId="10" />
+		<Monster name="Kylos" id="3000" isBoss="True" hp="2956800000" speciesId="3" />
 		<Monster name="Portal Generator" id="5001" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Temple Guard" id="5002" isBoss="False" hp="30000000" speciesId="0" />
 		<Monster name="Ptakum" id="5201" isBoss="False" hp="4200000000" speciesId="0" />
@@ -15008,13 +15099,13 @@
 		<Monster name="Defeat Theropath" id="911" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Apetus" id="912" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Harnovog" id="913" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Theropath" id="1000" isBoss="True" hp="1500000000" speciesId="10" />
+		<Monster name="Theropath" id="1000" isBoss="True" hp="1696000000" speciesId="10" />
 		<Monster name="Teleportal" id="1501" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Teleportal" id="1502" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Black Orb" id="1504" isBoss="False" hp="5670" speciesId="0" />
-		<Monster name="Apetus" id="2000" isBoss="True" hp="1500000000" speciesId="7" />
-		<Monster name="Harnovog" id="3000" isBoss="True" hp="2883333333" speciesId="10" />
+		<Monster name="Apetus" id="2000" isBoss="True" hp="1696000000" speciesId="7" />
+		<Monster name="Harnovog" id="3000" isBoss="True" hp="2956800000" speciesId="10" />
 		<Monster name="Tome of Forbidden Knowledge" id="5002" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Aktam" id="5003" isBoss="False" hp="60000" speciesId="0" />
 		<Monster name="Karakhir" id="5004" isBoss="False" hp="60000" speciesId="0" />
@@ -16254,270 +16345,291 @@
 		<Monster name="Thulsan Bloodborer" id="9011" isBoss="False" hp="37342" speciesId="0" />
 	</Zone>
 	<Zone id="885" name="Dreadspire" >
-		<Monster name="Teleportal" id="1501" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1502" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1503" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1504" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1505" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Phantom Crystal" id="9999" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori" id="88500" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sherippa" id="88501" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Akasha" id="88504" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Arzakaar" id="88506" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Halvaroggh" id="88507" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Killian" id="88508" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Thulsa" id="88509" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Predator" id="88511" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Saravash" id="88512" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skulregnath" id="88513" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Kelsaik" id="88514" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Lokmar Sorgalur" id="88516" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Melkatran" id="88517" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Hrathgol" id="88518" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Meldita" id="88519" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1502" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1503" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1504" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1505" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Phantom Crystal" id="9999" isBoss="False" hp="100" speciesId="0" />
+		<Monster name="Montori" id="88500" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Sherippa" id="88501" isBoss="True" hp="52800000" speciesId="5" />
+		<Monster name="Akasha" id="88504" isBoss="True" hp="192000000" speciesId="4" />
+		<Monster name="Arzakaar" id="88506" isBoss="True" hp="60000000" speciesId="1" />
+		<Monster name="Halvaroggh" id="88507" isBoss="True" hp="72000000" speciesId="0" />
+		<Monster name="Killian" id="88508" isBoss="True" hp="84000000" speciesId="4" />
+		<Monster name="Thulsa" id="88509" isBoss="True" hp="360000000" speciesId="4" />
+		<Monster name="Argon Predator" id="88511" isBoss="True" hp="192000000" speciesId="0" />
+		<Monster name="Saravash" id="88512" isBoss="True" hp="180000000" speciesId="0" />
+		<Monster name="Skulregnath" id="88513" isBoss="True" hp="216000000" speciesId="0" />
+		<Monster name="Kelsaik" id="88514" isBoss="True" hp="360000000" speciesId="4" />
+		<Monster name="Lokmar Sorgalur" id="88516" isBoss="True" hp="1080000000" speciesId="2" />
+		<Monster name="Melkatran" id="88517" isBoss="True" hp="900000000" speciesId="2" />
+		<Monster name="Hrathgol" id="88518" isBoss="True" hp="900000000" speciesId="2" />
+		<Monster name="Meldita" id="88519" isBoss="True" hp="1260000000" speciesId="2" />
 		<Monster name="Koleogg" id="88601" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Kaprima" id="88602" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Powerful Geode" id="99991" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Imperfect Nodule" id="99999" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Charged Montori" id="885004" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Empowered Montori" id="885005" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Supercharged Montori" id="885006" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Koyna" id="885015" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Vintros" id="885016" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Basilisk" id="885021" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Basilisk" id="885024" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Bloodstone Teralith" id="885032" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Scratch-built Golem" id="885037" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Incomplete Golem" id="885038" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Naga Acolyte" id="885041" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Naga Adept" id="885042" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Naga Shaman" id="885043" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Pestilence Caiman" id="885044" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Virulent Caiman" id="885045" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Endurance Crystal" id="885051" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Strengthening Crystal" id="885052" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Empowering Crystal" id="885053" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Bountiful Crystal" id="885054" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 4th Challenge" id="885055" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 9th Challenge" id="885056" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 14th Challenge" id="885057" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 20th Challenge" id="885058" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Arzakaar" id="885061" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Invincible Arzakaar" id="885062" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Arzakaar" id="885064" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Crimson Arzakaar" id="885065" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Azure Arzakaar" id="885066" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Forest Queen" id="885067" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Cruel Inquisitor" id="885068" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Halvaroggh" id="885071" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Invincible Halvaroggh" id="885072" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Halvaroggh" id="885074" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Crimson Halvaroggh" id="885075" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Azure Halvaroggh" id="885076" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Kallan Armor Soldier" id="885077" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Magister Priest" id="885078" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Killian" id="885081" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Invincible Killian" id="885082" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Killian" id="885084" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Terkasia" id="885085" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Azure Hydrath" id="885086" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Warrior" id="885087" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Berserker" id="885088" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Vyjalek" id="885089" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Walker" id="885090" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Awakener" id="885091" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Denier" id="885092" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Insulter" id="885093" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Thulsa's Plaything" id="885095" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Amani Urn" id="885101" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Popori Urn" id="885102" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Castanic Urn" id="885103" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Elin Urn" id="885104" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Shauliq" id="885111" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Ralzira" id="885112" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Nakara" id="885113" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Poisoned Unicorn" id="885114" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Enthralled Frogmaster" id="885115" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Devan Scout" id="885116" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Caprin Warrior" id="885117" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Violent Maligos" id="885118" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Gorilla" id="885119" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Suryati" id="885121" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Wall" id="885122" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Powerful Geode" id="99991" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Imperfect Nodule" id="99999" isBoss="False" hp="100" speciesId="0" />
+		<Monster name="Charged Montori" id="885004" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Empowered Montori" id="885005" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Supercharged Montori" id="885006" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Koyna" id="885015" isBoss="True" hp="52800000" speciesId="5" />
+		<Monster name="Vintros" id="885016" isBoss="True" hp="52800000" speciesId="5" />
+		<Monster name="Sturdy Basilisk" id="885021" isBoss="True" hp="168000000" speciesId="7" />
+		<Monster name="Twisted Basilisk" id="885024" isBoss="True" hp="108000000" speciesId="7" />
+		<Monster name="Bloodstone Teralith" id="885032" isBoss="True" hp="72000000" speciesId="7" />
+		<Monster name="Scratch-built Golem" id="885037" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Incomplete Golem" id="885038" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Naga Acolyte" id="885041" isBoss="False" hp="5400000" speciesId="0" />
+		<Monster name="Naga Adept" id="885042" isBoss="False" hp="5400000" speciesId="0" />
+		<Monster name="Naga Shaman" id="885043" isBoss="False" hp="5400000" speciesId="0" />
+		<Monster name="Pestilence Caiman" id="885044" isBoss="False" hp="500000" speciesId="0" />
+		<Monster name="Virulent Caiman" id="885045" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Endurance Crystal" id="885051" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Strengthening Crystal" id="885052" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Empowering Crystal" id="885053" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Bountiful Crystal" id="885054" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 4th Challenge" id="885055" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 9th Challenge" id="885056" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 14th Challenge" id="885057" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 20th Challenge" id="885058" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Sturdy Arzakaar" id="885061" isBoss="True" hp="180000000" speciesId="1" />
+		<Monster name="Invincible Arzakaar" id="885062" isBoss="True" hp="96000000" speciesId="1" />
+		<Monster name="Twisted Arzakaar" id="885064" isBoss="False" hp="108000000" speciesId="1" />
+		<Monster name="Crimson Arzakaar" id="885065" isBoss="True" hp="60000000" speciesId="1" />
+		<Monster name="Azure Arzakaar" id="885066" isBoss="True" hp="60000000" speciesId="1" />
+		<Monster name="Forest Queen" id="885067" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Cruel Inquisitor" id="885068" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Sturdy Halvaroggh" id="885071" isBoss="True" hp="216000000" speciesId="0" />
+		<Monster name="Invincible Halvaroggh" id="885072" isBoss="True" hp="108000000" speciesId="0" />
+		<Monster name="Twisted Halvaroggh" id="885074" isBoss="False" hp="108000000" speciesId="0" />
+		<Monster name="Crimson Halvaroggh" id="885075" isBoss="True" hp="72000000" speciesId="0" />
+		<Monster name="Azure Halvaroggh" id="885076" isBoss="True" hp="72000000" speciesId="0" />
+		<Monster name="Kallan Armor Soldier" id="885077" isBoss="False" hp="2500000" speciesId="2" />
+		<Monster name="Argon Magister Priest" id="885078" isBoss="False" hp="2500000" speciesId="2" />
+		<Monster name="Sturdy Killian" id="885081" isBoss="True" hp="252000000" speciesId="4" />
+		<Monster name="Invincible Killian" id="885082" isBoss="True" hp="120000000" speciesId="4" />
+		<Monster name="Twisted Killian" id="885084" isBoss="False" hp="108000000" speciesId="4" />
+		<Monster name="Terkasia" id="885085" isBoss="True" hp="84000000" speciesId="4" />
+		<Monster name="Azure Hydrath" id="885086" isBoss="True" hp="84000000" speciesId="4" />
+		<Monster name="Warrior" id="885087" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Berserker" id="885088" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Vyjalek" id="885089" isBoss="False" hp="200000000" speciesId="1" />
+		<Monster name="Death Walker" id="885090" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Death Awakener" id="885091" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Death Denier" id="885092" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Death Insulter" id="885093" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Thulsa's Plaything" id="885095" isBoss="False" hp="900000000" speciesId="0" />
+		<Monster name="Amani Urn" id="885101" isBoss="False" hp="10" speciesId="0" />
+		<Monster name="Popori Urn" id="885102" isBoss="False" hp="50000" speciesId="0" />
+		<Monster name="Castanic Urn" id="885103" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Elin Urn" id="885104" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Shauliq" id="885111" isBoss="False" hp="8000000" speciesId="0" />
+		<Monster name="Ralzira" id="885112" isBoss="False" hp="8000000" speciesId="0" />
+		<Monster name="Nakara" id="885113" isBoss="False" hp="8000000" speciesId="0" />
+		<Monster name="Poisoned Unicorn" id="885114" isBoss="False" hp="3500000" speciesId="5" />
+		<Monster name="Enthralled Frogmaster" id="885115" isBoss="False" hp="12600000" speciesId="0" />
+		<Monster name="Devan Scout" id="885116" isBoss="False" hp="3500000" speciesId="0" />
+		<Monster name="Caprin Warrior" id="885117" isBoss="False" hp="3500000" speciesId="5" />
+		<Monster name="Violent Maligos" id="885118" isBoss="False" hp="3500000" speciesId="0" />
+		<Monster name="Gorilla" id="885119" isBoss="False" hp="3500000" speciesId="0" />
+		<Monster name="Suryati" id="885121" isBoss="False" hp="3600000000" speciesId="0" />
+		<Monster name="Argon Wall" id="885122" isBoss="False" hp="3000000" speciesId="0" />
 		<Monster name="Fanged Gullet" id="885131" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Ghostly Obelisk" id="885132" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Ghostly Obelisk" id="885132" isBoss="False" hp="5000000" speciesId="0" />
 		<Monster name="Dark Marauder" id="885133" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Bloodpoison Gullet" id="885134" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Gula Glutton" id="885135" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Lil' Montori" id="885152" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Reflection" id="885154" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Charged Reflection" id="885155" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Empowered Reflection" id="885156" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Supercharged Reflection" id="885157" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Shardmaker" id="885158" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Overseer" id="885161" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Overseer" id="885164" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Overseer" id="885165" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Volsurus" id="885166" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Priest" id="885167" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Gula Glutton" id="885135" isBoss="False" hp="7000000" speciesId="0" />
+		<Monster name="Lil' Montori" id="885152" isBoss="False" hp="200" speciesId="0" />
+		<Monster name="Reflection" id="885154" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Charged Reflection" id="885155" isBoss="False" hp="600000" speciesId="0" />
+		<Monster name="Empowered Reflection" id="885156" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Supercharged Reflection" id="885157" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Shardmaker" id="885158" isBoss="False" hp="10000000" speciesId="0" />
+		<Monster name="Overseer" id="885161" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Overseer" id="885164" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Overseer" id="885165" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Volsurus" id="885166" isBoss="False" hp="1080000000" speciesId="2" />
+		<Monster name="Argon Priest" id="885167" isBoss="False" hp="300000000" speciesId="2" />
 		<Monster name="Shandra Manaya" id="885200" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Montori's Haul: 21st Challenge" id="886011" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Montori's Haul: 22nd Challenge" id="886022" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Montori" id="886033" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Spooky" id="8850511" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Bad Dream" id="8850512" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Scary" id="8850513" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Night Terror" id="8850514" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skeletal Archer" id="8850611" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skeletal Sorcerer" id="8850612" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skeletal Berserker" id="8850613" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Dark Knight" id="8850614" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Dark Priest" id="8850615" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Dark Warrior" id="8850616" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Spooky" id="8850511" isBoss="False" hp="750000" speciesId="0" />
+		<Monster name="Bad Dream" id="8850512" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Scary" id="8850513" isBoss="False" hp="750000" speciesId="0" />
+		<Monster name="Night Terror" id="8850514" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Skeletal Archer" id="8850611" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Skeletal Sorcerer" id="8850612" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Skeletal Berserker" id="8850613" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Dark Knight" id="8850614" isBoss="False" hp="5000000" speciesId="0" />
+		<Monster name="Dark Priest" id="8850615" isBoss="False" hp="5000000" speciesId="0" />
+		<Monster name="Dark Warrior" id="8850616" isBoss="False" hp="5000000" speciesId="0" />
 		<Monster name="Nightmare Generator" id="8851111" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Spectre" id="8851112" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 16th Challenge" id="8851611" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="17th Challenge Teleportal" id="8851612" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 17th Challenge" id="8851711" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="18th Challenge Teleportal" id="8851712" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 18th Challenge" id="8851811" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="19th Challenge Teleportal" id="8851812" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 19th Challenge" id="8851911" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="20th Challenge Teleportal" id="8851912" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Twisted Spectre" id="8851112" isBoss="False" hp="500000000" speciesId="0" />
+		<Monster name="Montori's Haul: 16th Challenge" id="8851611" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="17th Challenge Teleportal" id="8851612" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 17th Challenge" id="8851711" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="18th Challenge Teleportal" id="8851712" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 18th Challenge" id="8851811" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="19th Challenge Teleportal" id="8851812" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 19th Challenge" id="8851911" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="20th Challenge Teleportal" id="8851912" isBoss="False" hp="2000000" speciesId="0" />
 	</Zone>
 	<Zone id="886" name="Dreadspire: Upper Levels" >
-		<Monster name="Teleportal" id="1501" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1502" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1503" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1504" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Teleportal" id="1505" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Phantom Crystal" id="9999" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori" id="88500" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sherippa" id="88501" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Akasha" id="88504" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Arzakaar" id="88506" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Halvaroggh" id="88507" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Killian" id="88508" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Thulsa" id="88509" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Predator" id="88511" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Saravash" id="88512" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skulregnath" id="88513" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Kelsaik" id="88514" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Lokmar Sorgalur" id="88516" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Melkatran" id="88517" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Hrathgol" id="88518" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Meldita" id="88519" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Koleogg" id="88601" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Kaprima" id="88602" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Powerful Geode" id="99991" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Imperfect Nodule" id="99999" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Charged Montori" id="885004" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Empowered Montori" id="885005" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Supercharged Montori" id="885006" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Koyna" id="885015" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Vintros" id="885016" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Basilisk" id="885021" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Basilisk" id="885024" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Bloodstone Teralith" id="885032" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Scratch-built Golem" id="885037" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Incomplete Golem" id="885038" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Naga Acolyte" id="885041" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Naga Adept" id="885042" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Naga Shaman" id="885043" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Pestilence Caiman" id="885044" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Virulent Caiman" id="885045" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Endurance Crystal" id="885051" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Strengthening Crystal" id="885052" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Empowering Crystal" id="885053" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Bountiful Crystal" id="885054" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 4th Challenge" id="885055" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 9th Challenge" id="885056" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 14th Challenge" id="885057" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 22nd Challenge" id="885058" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Arzakaar" id="885061" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Invincible Arzakaar" id="885062" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Arzakaar" id="885064" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Crimson Arzakaar" id="885065" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Azure Arzakaar" id="885066" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Forest Queen" id="885067" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Cruel Inquisitor" id="885068" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Halvaroggh" id="885071" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Invincible Halvaroggh" id="885072" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Halvaroggh" id="885074" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Crimson Halvaroggh" id="885075" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Azure Halvaroggh" id="885076" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Kallan Armor Soldier" id="885077" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Magister Priest" id="885078" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Sturdy Killian" id="885081" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Invincible Killian" id="885082" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Killian" id="885084" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Terkasia" id="885085" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Azure Hydrath" id="885086" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Warrior" id="885087" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Berserker" id="885088" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Vyjalek" id="885089" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Walker" id="885090" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Awakener" id="885091" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Denier" id="885092" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Death Insulter" id="885093" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Thulsa's Plaything" id="885095" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Amani Urn" id="885101" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Popori Urn" id="885102" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Castanic Urn" id="885103" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Elin Urn" id="885104" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Shauliq" id="885111" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Ralzira" id="885112" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Nakara" id="885113" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Poisoned Unicorn" id="885114" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Enthralled Frogmaster" id="885115" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Devan Scout" id="885116" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Caprin Warrior" id="885117" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Violent Maligos" id="885118" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Gorilla" id="885119" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Suryati" id="885121" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Wall" id="885122" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1502" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1503" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1504" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Teleportal" id="1505" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Revivified Desolarus" id="8000" isBoss="True" hp="7124325120" speciesId="10" />
+		<Monster name="Revivified Rokdos" id="8100" isBoss="False" hp="11897177040" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8101" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8102" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8103" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8104" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8105" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8106" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8107" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8108" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8109" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8110" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8111" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8112" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8113" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8114" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8115" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Soul Jar" id="8116" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Revivified Viyor" id="8200" isBoss="False" hp="11897177040" speciesId="0" />
+		<Monster name="Revivified Darkan" id="9000" isBoss="True" hp="7124325120" speciesId="10" />
+		<Monster name="Revivified Phantom Crystal" id="9999" isBoss="False" hp="100" speciesId="0" />
+		<Monster name="Revivified Montori" id="88500" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Revivified Sherippa" id="88501" isBoss="True" hp="26400000" speciesId="5" />
+		<Monster name="Revivified Akasha" id="88504" isBoss="True" hp="96000000" speciesId="4" />
+		<Monster name="Revivified Arzakaar" id="88506" isBoss="True" hp="30000000" speciesId="1" />
+		<Monster name="Revivified Halvaroggh" id="88507" isBoss="True" hp="36000000" speciesId="0" />
+		<Monster name="Revivified Killian" id="88508" isBoss="True" hp="42000000" speciesId="4" />
+		<Monster name="Revivified Thulsa" id="88509" isBoss="True" hp="180000000" speciesId="4" />
+		<Monster name="Revivified Argon Predator" id="88511" isBoss="True" hp="96000000" speciesId="0" />
+		<Monster name="Revivified Saravash" id="88512" isBoss="True" hp="120000000" speciesId="0" />
+		<Monster name="Revivified Skulregnath" id="88513" isBoss="True" hp="144000000" speciesId="0" />
+		<Monster name="Revivified Kelsaik" id="88514" isBoss="True" hp="180000000" speciesId="4" />
+		<Monster name="Revivified Lokmar Sorgalur" id="88516" isBoss="True" hp="1100000000" speciesId="2" />
+		<Monster name="Revivified Melkatran" id="88517" isBoss="True" hp="3849344000" speciesId="2" />
+		<Monster name="Revivified Hrathgol" id="88518" isBoss="True" hp="3849344000" speciesId="2" />
+		<Monster name="Revivified Meldita" id="88519" isBoss="True" hp="7124325120" speciesId="2" />
+		<Monster name="Revivified Koleogg" id="88601" isBoss="True" hp="1800000000" speciesId="0" />
+		<Monster name="Revivified Kaprima" id="88602" isBoss="True" hp="7124325120" speciesId="10" />
+		<Monster name="Powerful Geode" id="99991" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Imperfect Nodule" id="99999" isBoss="False" hp="100" speciesId="0" />
+		<Monster name="Charged Montori" id="885004" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Empowered Montori" id="885005" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Supercharged Montori" id="885006" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Revivified Koyna" id="885015" isBoss="True" hp="26400000" speciesId="5" />
+		<Monster name="Revivified Vintros" id="885016" isBoss="True" hp="26400000" speciesId="5" />
+		<Monster name="Revivified Sturdy Basilisk" id="885021" isBoss="True" hp="84000000" speciesId="7" />
+		<Monster name="Revivified Twisted Basilisk" id="885024" isBoss="True" hp="36000000" speciesId="7" />
+		<Monster name="Revivified Bloodstone Teralith" id="885032" isBoss="True" hp="36000000" speciesId="7" />
+		<Monster name="Revivified Scratch-built Golem" id="885037" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Revivified Incomplete Golem" id="885038" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Revivified Naga Acolyte" id="885041" isBoss="False" hp="1800000" speciesId="0" />
+		<Monster name="Revivified Naga Adept" id="885042" isBoss="False" hp="1800000" speciesId="0" />
+		<Monster name="Revivified Naga Shaman" id="885043" isBoss="False" hp="1800000" speciesId="0" />
+		<Monster name="Revivified Pestilence Caiman" id="885044" isBoss="False" hp="500000" speciesId="0" />
+		<Monster name="Revivified Virulent Caiman" id="885045" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Endurance Crystal" id="885051" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Strengthening Crystal" id="885052" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Empowering Crystal" id="885053" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Bountiful Crystal" id="885054" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 4th Challenge" id="885055" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 9th Challenge" id="885056" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 14th Challenge" id="885057" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 22nd Challenge" id="885058" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Sturdy Arzakaar" id="885061" isBoss="True" hp="90000000" speciesId="1" />
+		<Monster name="Invincible Arzakaar" id="885062" isBoss="True" hp="48000000" speciesId="1" />
+		<Monster name="Twisted Arzakaar" id="885064" isBoss="False" hp="36000000" speciesId="1" />
+		<Monster name="Crimson Arzakaar" id="885065" isBoss="True" hp="30000000" speciesId="1" />
+		<Monster name="Azure Arzakaar" id="885066" isBoss="True" hp="30000000" speciesId="1" />
+		<Monster name="Forest Queen" id="885067" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Cruel Inquisitor" id="885068" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Sturdy Halvaroggh" id="885071" isBoss="True" hp="108000000" speciesId="0" />
+		<Monster name="Invincible Halvaroggh" id="885072" isBoss="True" hp="54000000" speciesId="0" />
+		<Monster name="Twisted Halvaroggh" id="885074" isBoss="False" hp="36000000" speciesId="0" />
+		<Monster name="Crimson Halvaroggh" id="885075" isBoss="True" hp="36000000" speciesId="0" />
+		<Monster name="Azure Halvaroggh" id="885076" isBoss="True" hp="36000000" speciesId="0" />
+		<Monster name="Kallan Armor Soldier" id="885077" isBoss="False" hp="2500000" speciesId="2" />
+		<Monster name="Argon Magister Priest" id="885078" isBoss="False" hp="2500000" speciesId="2" />
+		<Monster name="Sturdy Killian" id="885081" isBoss="True" hp="126000000" speciesId="4" />
+		<Monster name="Invincible Killian" id="885082" isBoss="True" hp="60000000" speciesId="4" />
+		<Monster name="Twisted Killian" id="885084" isBoss="False" hp="36000000" speciesId="4" />
+		<Monster name="Terkasia" id="885085" isBoss="True" hp="42000000" speciesId="4" />
+		<Monster name="Azure Hydrath" id="885086" isBoss="True" hp="42000000" speciesId="4" />
+		<Monster name="Warrior" id="885087" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Berserker" id="885088" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Vyjalek" id="885089" isBoss="False" hp="200000000" speciesId="1" />
+		<Monster name="Death Walker" id="885090" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Death Awakener" id="885091" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Death Denier" id="885092" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Death Insulter" id="885093" isBoss="False" hp="1200000" speciesId="0" />
+		<Monster name="Thulsa's Plaything" id="885095" isBoss="False" hp="900000000" speciesId="0" />
+		<Monster name="Amani Urn" id="885101" isBoss="False" hp="10" speciesId="0" />
+		<Monster name="Popori Urn" id="885102" isBoss="False" hp="50000" speciesId="0" />
+		<Monster name="Castanic Urn" id="885103" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Elin Urn" id="885104" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Shauliq" id="885111" isBoss="False" hp="8000000" speciesId="0" />
+		<Monster name="Ralzira" id="885112" isBoss="False" hp="8000000" speciesId="0" />
+		<Monster name="Nakara" id="885113" isBoss="False" hp="8000000" speciesId="0" />
+		<Monster name="Poisoned Unicorn" id="885114" isBoss="False" hp="3500000" speciesId="5" />
+		<Monster name="Enthralled Frogmaster" id="885115" isBoss="False" hp="4200000" speciesId="0" />
+		<Monster name="Devan Scout" id="885116" isBoss="False" hp="3500000" speciesId="0" />
+		<Monster name="Caprin Warrior" id="885117" isBoss="False" hp="3500000" speciesId="5" />
+		<Monster name="Violent Maligos" id="885118" isBoss="False" hp="3500000" speciesId="0" />
+		<Monster name="Gorilla" id="885119" isBoss="False" hp="3500000" speciesId="0" />
+		<Monster name="Suryati" id="885121" isBoss="False" hp="1200000000" speciesId="0" />
+		<Monster name="Argon Wall" id="885122" isBoss="False" hp="3000000" speciesId="0" />
 		<Monster name="Fanged Gullet" id="885131" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Ghostly Obelisk" id="885132" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Ghostly Obelisk" id="885132" isBoss="False" hp="5000000" speciesId="0" />
 		<Monster name="Dark Marauder" id="885133" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Bloodpoison Gullet" id="885134" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Gula Glutton" id="885135" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Lil' Montori" id="885152" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Reflection" id="885154" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Charged Reflection" id="885155" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Empowered Reflection" id="885156" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Supercharged Reflection" id="885157" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Shardmaker" id="885158" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Overseer" id="885161" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Overseer" id="885164" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Overseer" id="885165" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Volsurus" id="885166" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Argon Priest" id="885167" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Shandra Manaya" id="885200" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 20th Challenge" id="886011" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 21st Challenge" id="886022" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori" id="886033" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Spooky" id="8850511" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Bad Dream" id="8850512" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Scary" id="8850513" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Night Terror" id="8850514" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skeletal Archer" id="8850611" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skeletal Sorcerer" id="8850612" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Skeletal Berserker" id="8850613" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Dark Knight" id="8850614" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Dark Priest" id="8850615" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Dark Warrior" id="8850616" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Gula Glutton" id="885135" isBoss="False" hp="7000000" speciesId="0" />
+		<Monster name="Lil' Montori" id="885152" isBoss="False" hp="200" speciesId="0" />
+		<Monster name="Reflection" id="885154" isBoss="False" hp="300000" speciesId="0" />
+		<Monster name="Charged Reflection" id="885155" isBoss="False" hp="600000" speciesId="0" />
+		<Monster name="Empowered Reflection" id="885156" isBoss="False" hp="1000000" speciesId="0" />
+		<Monster name="Supercharged Reflection" id="885157" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Shardmaker" id="885158" isBoss="False" hp="10000000" speciesId="0" />
+		<Monster name="Overseer" id="885161" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Overseer" id="885164" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Overseer" id="885165" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Volsurus" id="885166" isBoss="False" hp="360000000" speciesId="2" />
+		<Monster name="Argon Priest" id="885167" isBoss="False" hp="300000000" speciesId="2" />
+		<Monster name="Revivified Shandra Manaya" id="885200" isBoss="True" hp="8767973880" speciesId="2" />
+		<Monster name="Revivified Shandra Manaya" id="885201" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Montori's Haul: 20th Challenge" id="886011" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 21st Challenge" id="886022" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori" id="886033" isBoss="False" hp="1400000000" speciesId="0" />
+		<Monster name="Spooky" id="8850511" isBoss="False" hp="750000" speciesId="0" />
+		<Monster name="Bad Dream" id="8850512" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Scary" id="8850513" isBoss="False" hp="750000" speciesId="0" />
+		<Monster name="Night Terror" id="8850514" isBoss="False" hp="1500000" speciesId="0" />
+		<Monster name="Skeletal Archer" id="8850611" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Skeletal Sorcerer" id="8850612" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Skeletal Berserker" id="8850613" isBoss="False" hp="3000000" speciesId="0" />
+		<Monster name="Dark Knight" id="8850614" isBoss="False" hp="5000000" speciesId="0" />
+		<Monster name="Dark Priest" id="8850615" isBoss="False" hp="5000000" speciesId="0" />
+		<Monster name="Dark Warrior" id="8850616" isBoss="False" hp="5000000" speciesId="0" />
 		<Monster name="Nightmare Generator" id="8851111" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Twisted Spectre" id="8851112" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 16th Challenge" id="8851611" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="17th Challenge Teleportal" id="8851612" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 17th Challenge" id="8851711" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="18th Challenge Teleportal" id="8851712" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 18th Challenge" id="8851811" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="19th Challenge Teleportal" id="8851812" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Montori's Haul: 19th Challenge" id="8851911" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="22nd Challenge Teleportal" id="8851912" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="20th Challenge Teleportal" id="8852012" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="21st Challenge Teleportal" id="8852112" isBoss="False" hp="0" speciesId="0" />
+		<Monster name="Twisted Spectre" id="8851112" isBoss="False" hp="500000000" speciesId="0" />
+		<Monster name="Montori's Haul: 16th Challenge" id="8851611" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="17th Challenge Teleportal" id="8851612" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 17th Challenge" id="8851711" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="18th Challenge Teleportal" id="8851712" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 18th Challenge" id="8851811" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="19th Challenge Teleportal" id="8851812" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="Montori's Haul: 19th Challenge" id="8851911" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="22nd Challenge Teleportal" id="8851912" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="20th Challenge Teleportal" id="8852012" isBoss="False" hp="2000000" speciesId="0" />
+		<Monster name="21st Challenge Teleportal" id="8852112" isBoss="False" hp="2000000" speciesId="0" />
 	</Zone>
 	<Zone id="887" name="Bastion of Lok (Solo)" >
 		<Monster name="Murdranak" id="101" isBoss="False" hp="6413" speciesId="0" />
@@ -16820,15 +16932,15 @@
 		<Monster name="Kill Nightmare Resurrected Malgarios" id="912" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Kill Nightmare Lachelith" id="913" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="(Boss) Go to the Lady's Chamber via a teleportal and kill Nightmare Lachelith." id="914" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Nightmare Resurrected Atrocitas" id="1000" isBoss="True" hp="32000000000" speciesId="7" />
+		<Monster name="Nightmare Resurrected Atrocitas" id="1000" isBoss="True" hp="1906000000" speciesId="7" />
 		<Monster name="Nightmare Resurrected Atrocitas" id="1001" isBoss="False" hp="12670" speciesId="7" />
 		<Monster name="Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="1502" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="10000" speciesId="0" />
-		<Monster name="Nightmare Resurrected Malgarios" id="2000" isBoss="True" hp="30000000000" speciesId="7" />
+		<Monster name="Nightmare Resurrected Malgarios" id="2000" isBoss="True" hp="1906000000" speciesId="7" />
 		<Monster name="Baby Arachnen" id="2001" isBoss="False" hp="2000000000" speciesId="0" />
 		<Monster name="Tasty Arachnen Egg" id="2002" isBoss="False" hp="100000" speciesId="0" />
-		<Monster name="Nightmare Lachelith" id="3000" isBoss="True" hp="40000000000" speciesId="10" />
+		<Monster name="Nightmare Lachelith" id="3000" isBoss="True" hp="3302912000" speciesId="10" />
 	</Zone>
 	<Zone id="975" name="Kelsaik's Raid (20-Person Raid)" >
 		<Monster name="Raid XX Kelsaik" id="1000" isBoss="True" hp="341391474" speciesId="4" />
@@ -16949,13 +17061,13 @@
 		<Monster name="Defeat Nightmare Theropath" id="911" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Nightmare Apetus" id="912" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Defeat Nightmare Harnovog" id="913" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Nightmare Theropath" id="1000" isBoss="True" hp="5000000000" speciesId="10" />
+		<Monster name="Nightmare Theropath" id="1000" isBoss="True" hp="1906000000" speciesId="10" />
 		<Monster name="Teleportal" id="1501" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="1502" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Black Orb" id="1504" isBoss="False" hp="945" speciesId="0" />
-		<Monster name="Nightmare Apetus" id="2000" isBoss="True" hp="5600000000" speciesId="7" />
-		<Monster name="Nightmare Harnovog" id="3000" isBoss="True" hp="9000000000" speciesId="10" />
+		<Monster name="Nightmare Apetus" id="2000" isBoss="True" hp="1906000000" speciesId="7" />
+		<Monster name="Nightmare Harnovog" id="3000" isBoss="True" hp="3302912000" speciesId="10" />
 		<Monster name="Orcan Guard" id="5022" isBoss="False" hp="600000000" speciesId="0" />
 	</Zone>
 	<Zone id="985" name="Velik's Sanctuary (Hard)" >
@@ -17583,6 +17695,7 @@
 		<Monster name="Ferocious Murderwing Larva" id="1213" isBoss="False" hp="24879054" speciesId="0" />
 		<Monster name="Teleportal" id="1503" isBoss="False" hp="80000" speciesId="0" />
 		<Monster name="Teleportal" id="1510" isBoss="False" hp="80000" speciesId="0" />
+		<Monster name="Teleportal" id="1599" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Naga Guide" id="2000" isBoss="False" hp="24879054" speciesId="6" />
 		<Monster name="Naga Guide" id="2001" isBoss="False" hp="24879054" speciesId="6" />
 		<Monster name="Naga Guide" id="2002" isBoss="False" hp="24879054" speciesId="6" />
@@ -19492,6 +19605,20 @@
 		<Monster name="Brawler and Priest" id="6011" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Brawler and Mystic" id="6012" isBoss="False" hp="0" speciesId="0" />
 	</Zone>
+	<Zone id="3014" name="Broken Dimension" >
+		<Monster name="Dimension Seal" id="777" isBoss="False" hp="9999999827968" speciesId="0" />
+		<Monster name="Mutated Nightmare Bandersnatch" id="1006" isBoss="True" hp="30556187500" speciesId="0" />
+		<Monster name="Mutated Nightmare Bandersnatch" id="1011" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Mutated Nightmare Bandersnatch" id="1012" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Fractured Soul" id="1040" isBoss="True" hp="3055618750" speciesId="0" />
+		<Monster name="Dimensional Rift" id="1041" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Rift Home" id="1042" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Rift Home" id="1043" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Rift Home" id="1044" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Rift Home" id="1045" isBoss="False" hp="1000000000" speciesId="0" />
+		<Monster name="Teleportal" id="5001" isBoss="False" hp="10000" speciesId="0" />
+		<Monster name="Exit Teleportal" id="5002" isBoss="False" hp="10000" speciesId="0" />
+	</Zone>
 	<Zone id="3016" name="Lilith's Keep" >
 		<Monster name="Kill Pyrepelt" id="911" isBoss="False" hp="0" speciesId="0" />
 		<Monster name="Kill Arachandlebra" id="912" isBoss="False" hp="0" speciesId="0" />
@@ -19645,7 +19772,7 @@
 	</Zone>
 	<Zone id="3027" name="Forbidden Arena" >
 		<Monster name="Defeat Hagufna." id="100" isBoss="False" hp="0" speciesId="0" />
-		<Monster name="Hagufna" id="1000" isBoss="True" hp="14400000000" speciesId="0" />
+		<Monster name="Hagufna" id="1000" isBoss="True" hp="3849344000" speciesId="0" />
 		<Monster name="Exit Teleportal" id="1502" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Exit Teleportal" id="1503" isBoss="False" hp="10000" speciesId="0" />
 		<Monster name="Hidden Book" id="6999" isBoss="False" hp="10000" speciesId="0" />
@@ -20491,7 +20618,7 @@
 		<Monster name="Amarre" id="10002" isBoss="False" hp="10000" speciesId="0" />
 	</Zone>
 	<Zone id="3102" name="Kalligar's Arena" >
-		<Monster name="Commander Kalligar" id="1000" isBoss="True" hp="12000000000" speciesId="6" />
+		<Monster name="Commander Kalligar" id="1000" isBoss="True" hp="3849344000" speciesId="6" />
 		<Monster name="Commander Kalligar" id="1001" isBoss="False" hp="13038" speciesId="0" />
 		<Monster name="Commander Kalligar" id="1002" isBoss="False" hp="13038" speciesId="0" />
 		<Monster name="Commander Kalligar" id="1003" isBoss="False" hp="13038" speciesId="0" />
@@ -20678,7 +20805,7 @@
 		<Monster name="Nightmare Gossamer Regent" id="320127" isBoss="False" hp="500000000000" speciesId="0" />
 	</Zone>
 	<Zone id="3202" name="Kalligar's Arena (Hard)" >
-		<Monster name="Nightmare Commander Kalligar" id="1000" isBoss="True" hp="21597408912" speciesId="6" />
+		<Monster name="Nightmare Commander Kalligar" id="1000" isBoss="True" hp="7124325120" speciesId="6" />
 		<Monster name="Nightmare Commander Kalligar" id="1001" isBoss="False" hp="13038" speciesId="0" />
 		<Monster name="Nightmare Commander Kalligar" id="1002" isBoss="False" hp="13038" speciesId="0" />
 		<Monster name="Nightmare Commander Kalligar" id="1003" isBoss="False" hp="13038" speciesId="0" />

@@ -1594,11 +1594,11 @@
 91230	Common	Common	Brawler	Jackhammer XI	False		icon_skills.rapidattack_tex
 91231	Common	Common	Brawler	Jackhammer XI	False		icon_skills.rapidattack_tex
 100100	Common	Common	Brawler	Counterpunch I	False		icon_skills.counterattack2_tex
-100130	Common	Common	Brawler	Counterpunch I	False		icon_skills.counterattack2_tex
+100130	Common	Common	Brawler	Retribution I	False		icon_skills.counterattack_tex
 100200	Common	Common	Brawler	Counterpunch II	False		icon_skills.counterattack2_tex
-100230	Common	Common	Brawler	Counterpunch II	False		icon_skills.counterattack2_tex
+100230	Common	Common	Brawler	Retribution II	False		icon_skills.counterattack_tex
 100300	Common	Common	Brawler	Counterpunch III	False		icon_skills.counterattack2_tex
-100330	Common	Common	Brawler	Counterpunch III	False		icon_skills.counterattack2_tex
+100330	Common	Common	Brawler	Retribution III	False		icon_skills.counterattack_tex
 100400	Common	Common	Brawler	Counterpunch IV	False		icon_skills.counterattack2_tex
 100430	Common	Common	Brawler	Counterpunch IV	False		icon_skills.counterattack2_tex
 100500	Common	Common	Brawler	Counterpunch V	False		icon_skills.counterattack2_tex
@@ -2545,6 +2545,7 @@
 470170	Common	Common	Gunner	Obliteration	False		icon_skills.carpetbombing_tex
 510120	Common	Common	Gunner	[HB] Obliteration	False		icon_skills.arcanepieces_tex
 520120	Common	Common	Gunner	Arcane Splash Damage	False		icon_skills.arcanepieces_tex
+9100100	Common	Common	Gunner	Apex Urgency	False		icon_skills.awakenaura_tex
 10100	Common	Common	Lancer	Combo Attack I	False		icon_skills.comboattack_tex
 10101	Common	Common	Lancer	Combo Attack I	False		icon_skills.comboattack_tex
 10102	Common	Common	Lancer	Combo Attack I	False		icon_skills.comboattack_tex
@@ -4585,13 +4586,13 @@
 150280	Common	Common	Reaper	Retribution II	False		icon_skills.counterattack_tex
 150300	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
 150301	Common	Common	Reaper	Reckoning	False		icon_skills.counterattack_awaken_tex
-150330	Common	Common	Reaper	Counterpunch III	False		icon_skills.counterattack2_tex
+150330	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
 150380	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
-150381	Common	Common	Reaper	Counterpunch III	False		icon_skills.counterattack2_tex
-150382	Common	Common	Reaper	Counterpunch III	False		icon_skills.counterattack2_tex
-150390	Common	Common	Reaper	Counterpunch III	False		icon_skills.counterattack2_tex
-150391	Common	Common	Reaper	Counterpunch III	False		icon_skills.counterattack2_tex
-150392	Common	Common	Reaper	Counterpunch III	False		icon_skills.counterattack2_tex
+150381	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
+150382	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
+150390	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
+150391	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
+150392	Common	Common	Reaper	Retribution III	False		icon_skills.counterattack_tex
 160100	Common	Common	Reaper	Shadow Reaping	False		icon_skills.descentofdarkness_tex
 163100	Common	Common	Reaper	Shadow Reaping	False		icon_skills.descentofdarkness_tex
 163200	Common	Common	Reaper	Shadow Reaping	False		icon_skills.descentofdarkness_tex
@@ -6482,6 +6483,7 @@
 250131	Common	Common	Valkyrie	Godsfall	False		icon_skills.warbegin_tex
 250132	Common	Common	Valkyrie	Godsfall	False		icon_skills.warbegin_tex
 250199	Common	Common	Valkyrie	Godsfall	False		icon_skills.warbegin_tex
+9100100	Common	Common	Valkyrie	Apex Urgency	False		icon_skills.awakenaura_tex
 10100	Common	Common	Warrior	Combo Attack I	False		icon_skills.comboattack_tex
 10101	Common	Common	Warrior	Combo Attack I	False		icon_skills.comboattack_tex
 10102	Common	Common	Warrior	Combo Attack I	False		icon_skills.comboattack_tex

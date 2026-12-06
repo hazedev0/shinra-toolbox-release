@@ -259,6 +259,13 @@
       <Section id="9039" mapId="WMap_DG_ASE_A" nameId="9039001" />
       <Section id="9091" mapId="WMap_DG_ASE_ENC_SD" nameId="9091001" />
       <Section id="9047" mapId="WMap_EX_ASE_Halloween_T42" nameId="9047001" />
+      <Section id="9110" mapId="WMap_HS_Cottage" nameId="9110001" />
+      <Section id="9113" mapId="WMap_HS_CottageEmpty" nameId="9113001" />
+      <Section id="9111" mapId="WMap_HS_Homestead" nameId="9111001" />
+      <Section id="9114" mapId="WMap_HS_HomesteadEmpty" nameId="9114001" />
+      <Section id="9112" mapId="WMap_HS_Manor" nameId="9112001" />
+      <Section id="9115" mapId="WMap_HS_ManorEmpty" nameId="9115001" />
+      <Section id="9105" mapId="WMap_Rimecrest" nameId="9105001" />
       <Section id="9049" mapId="WMap_Hollowmere" nameId="9049001" />
       <Section id="9052" mapId="WMap_DG_FV_SUM_DG03" nameId="9052001" type="dungeon" />
       <Section id="9070" mapId="WMap_Lie_Empty" nameId="9070" type="dungeon" />
@@ -526,6 +533,8 @@
       <Section id="3204" mapId="WMap_DG_Rucmia_3204" nameId="3204" type="dungeon" />
       <Section id="3105" mapId="WMap_DG_FDI_04_3F_FL" nameId="3105" type="dungeon" />
       <Section id="3205" mapId="WMap_DG_FDI_04_3F_CFL" nameId="3205" type="dungeon" />
+      <Section id="990101" mapId="WMap_DG_BrokenDimension" nameId="9901001" type="dungeon" />
+      <Section id="990102" mapId="WMap_DG_BrokenDimensionArena" nameId="9901005" type="dungeon" />
     </Guard>
     <Guard id="29" mapId="" nameId="0" continentId="3051">
       <Section id="3051" mapId="WMap_ATW_Field_01" nameId="3051" />
